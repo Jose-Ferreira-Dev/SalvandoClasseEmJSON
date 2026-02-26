@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "Jos\u00e9",
+    "idade": 23,
+    "altura": 1.8,
+    "viva": true
+  },
+  {
+    "nome": "Maria",
+    "idade": 22,
+    "altura": 1.76,
+    "viva": true
+  },
+  {
+    "nome": "Jo\u00e3o",
+    "idade": 89,
+    "altura": 1.8,
+    "viva": false
+  }
+]

@@ -1,0 +1,3 @@
+Para usar esse código, rode o arquivo save_class.py para salvar os dados no arquivo savedClass.json
+Após isso, rode o load_class.py para carregar essas informações no terminal. 
+
